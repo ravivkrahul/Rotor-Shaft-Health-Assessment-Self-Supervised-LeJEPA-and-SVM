@@ -1,0 +1,31 @@
+Seed,Removed,Kernel,TestAcc
+0,None (clean),RBF,100.0
+0,None (clean),Linear,100.0
+0,1X (21 Hz),RBF,33.33333333333333
+0,1X (21 Hz),Linear,33.33333333333333
+0,2X (42 Hz),RBF,100.0
+0,2X (42 Hz),Linear,100.0
+0,3X (63 Hz),RBF,100.0
+0,3X (63 Hz),Linear,100.0
+0,Largest peak (484 Hz),RBF,100.0
+0,Largest peak (484 Hz),Linear,100.0
+1,None (clean),RBF,100.0
+1,None (clean),Linear,100.0
+1,1X (21 Hz),RBF,33.33333333333333
+1,1X (21 Hz),Linear,33.33333333333333
+1,2X (42 Hz),RBF,96.66666666666667
+1,2X (42 Hz),Linear,100.0
+1,3X (63 Hz),RBF,100.0
+1,3X (63 Hz),Linear,100.0
+1,Largest peak (484 Hz),RBF,100.0
+1,Largest peak (484 Hz),Linear,100.0
+2,None (clean),RBF,100.0
+2,None (clean),Linear,100.0
+2,1X (21 Hz),RBF,33.33333333333333
+2,1X (21 Hz),Linear,33.33333333333333
+2,2X (42 Hz),RBF,93.33333333333333
+2,2X (42 Hz),Linear,93.33333333333333
+2,3X (63 Hz),RBF,100.0
+2,3X (63 Hz),Linear,100.0
+2,Largest peak (484 Hz),RBF,100.0
+2,Largest peak (484 Hz),Linear,100.0

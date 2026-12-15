@@ -1,0 +1,5 @@
+Kernel,Space,TestAcc,nSV
+Linear,PC1-PC2 (2-D),100.0,7.0
+Linear,PCA-6 (used in pipeline),100.0,
+RBF,PC1-PC2 (2-D),100.0,9.0
+RBF,PCA-6 (used in pipeline),100.0,

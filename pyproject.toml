@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rotor-shaft-health-assessment-self-supervised-lejepa-and-svm"
+version = "1.0.0"
+description = "Rotor Shaft Health Assessment: Self-Supervised LeJEPA and SVM: self-supervised LeJEPA 1D-CNN encoder + SVM for rotor shaft unbalance diagnosis from vibration data"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Rahul Ravi Vk" }]
+dependencies = [
+    "numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "scikit-learn>=1.3",
+    "matplotlib>=3.7", "torch>=2.1", "streamlit>=1.46",
+]
+
+[project.urls]
+Repository = "https://github.com/<your-username>/Rotor-Shaft-Health-Assessment-Self-Supervised-LeJEPA-and-SVM"
+
+[project.scripts]
+lejepa-svm = "lejepa_svm.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

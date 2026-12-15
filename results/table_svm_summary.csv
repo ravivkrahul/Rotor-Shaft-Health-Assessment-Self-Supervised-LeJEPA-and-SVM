@@ -1,0 +1,18 @@
+Features,Model,mean,std
+Hand-crafted top-6,SVM Linear,96.67,
+Hand-crafted top-6,SVM Polynomial,96.67,
+Hand-crafted top-6,SVM RBF,96.67,
+Hand-crafted top-6,SVM Sigmoid,93.33,
+Hybrid (top-6 + LeJEPA),SVM Linear,98.89,1.92
+Hybrid (top-6 + LeJEPA),SVM Polynomial,98.89,1.92
+Hybrid (top-6 + LeJEPA),SVM RBF,97.78,3.85
+Hybrid (top-6 + LeJEPA),SVM Sigmoid,96.67,5.77
+LeJEPA,SVM Linear,100.0,0.0
+LeJEPA,SVM Polynomial,98.89,1.92
+LeJEPA,SVM RBF,100.0,0.0
+LeJEPA,SVM Sigmoid,100.0,0.0
+LeJEPA,Window SVM RBF + vote,100.0,0.0
+Random-weight encoder,SVM Linear,73.33,8.82
+Random-weight encoder,SVM Polynomial,74.44,13.88
+Random-weight encoder,SVM RBF,71.11,6.94
+Random-weight encoder,SVM Sigmoid,73.33,12.02
